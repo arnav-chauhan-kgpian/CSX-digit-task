@@ -1,0 +1,10 @@
+myenv/
+venv/
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+# Local env files
+.env
+.env.local
